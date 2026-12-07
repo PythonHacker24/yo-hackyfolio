@@ -17,16 +17,16 @@ export const metadata: Metadata = {
   description: "All about me",
   openGraph: {
     title: "Aditya Patil",
-    description: "Explore Aditya's World",
+    description: "justaditya.com",
     url: "/",
     siteName: "Aditya Patil",
     type: "website",
-    images: [{ url: "/og.png", width: 1200, height: 630, alt: "Explore Aditya's World" }],
+    images: [{ url: "/og.png", width: 1200, height: 630, alt: "justaditya.com" }],
   },
   twitter: {
     card: "summary_large_image",
     title: "Aditya Patil",
-    description: "Explore Aditya's World",
+    description: "justaditya.com",
     images: ["/og.png"],
   },
 };
