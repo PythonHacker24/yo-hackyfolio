@@ -1,6 +1,5 @@
 import { SectionShell } from "../SectionShell";
 import { Icon } from "../icons";
-import { WaterImage } from "../WaterImage";
 import type { Social } from "../types";
 
 export interface Cta {
@@ -85,7 +84,8 @@ export function ContactSection({
                 {/* Card shadow layers for depth */}
                 <div className="absolute inset-0 rounded-2xl bg-gray-200 dark:bg-gray-700 translate-x-1.5 translate-y-1.5" />
                 <div className="relative rounded-2xl overflow-hidden w-40 sm:w-44 aspect-square border border-gray-200 dark:border-gray-700 shadow-md">
-                  <WaterImage src={data.image} alt="Illustration" />
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img src={data.image} alt="Illustration" className="h-full w-full object-cover" loading="lazy" />
                   {/* Subtle overlay for dark mode blend */}
                   <div className="absolute inset-0 bg-black/0 dark:bg-black/10 pointer-events-none" />
                 </div>

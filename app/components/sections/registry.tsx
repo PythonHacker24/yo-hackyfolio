@@ -3,6 +3,7 @@ import type { PortfolioMeta, Social } from "../types";
 import { Hero, type HeroData } from "./Hero";
 import { ExperienceSection, type ExperienceData } from "./ExperienceSection";
 import { TechStackSection, type TechStackData } from "./TechStackSection";
+import { AiWorkflowSection, type AiWorkflowData } from "./AiWorkflowSection";
 import { ExpandableCardSection, type ExpandableCardData } from "./ExpandableCardSection";
 import { ProjectSection, type ProjectData } from "./ProjectSection";
 import { YouTubeSection, type YouTubeData } from "./YouTubeSection";
@@ -23,6 +24,7 @@ import { PodcastSection, type PodcastData } from "./PodcastSection";
 export type Section =
   | { type: "hero"; data: HeroData }
   | { type: "experience"; title: string; data: ExperienceData }
+  | { type: "aiWorkflow"; title: string; data: AiWorkflowData }
   | { type: "techStack"; title: string; data: TechStackData }
   | { type: "expandableCard"; title: string; data: ExpandableCardData }
   | { type: "project"; title: string; data: ProjectData }
@@ -55,6 +57,8 @@ export function SectionRenderer({ section, ctx }: { section: Section; ctx: Secti
       return <Hero data={section.data} time={ctx.time} />;
     case "experience":
       return <ExperienceSection title={section.title} data={section.data} />;
+    case "aiWorkflow":
+      return <AiWorkflowSection title={section.title} data={section.data} />;
     case "techStack":
       return <TechStackSection title={section.title} data={section.data} />;
     case "expandableCard":

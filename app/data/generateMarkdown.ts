@@ -100,6 +100,19 @@ export function generateMarkdown(data: PortfolioData, time: string): string {
     parts.push(`## ${publications.title}\n\n${items}`);
   }
 
+  // Coding agents / AI workflow
+  const agents = find(sections, "aiWorkflow");
+  if (agents) {
+    const a = agents.data;
+    const steps = a.steps.map((s, i) => `${i + 1}. **${s.label}:** ${s.text}`).join("\n");
+    const tools = a.tools
+      .map((t) => `- **${t.name}** (${t.status})${t.note ? `: ${t.note}` : ""}${t.tags ? ` Uses: ${t.tags.join(", ")}.` : ""}`)
+      .join("\n");
+    const also = a.alsoTried ? `\n\n${a.alsoTried.label}: ${a.alsoTried.items.join(", ")}` : "";
+    const closing = a.closing ? `\n\n${blocks(a.closing)}` : "";
+    parts.push(`## ${agents.title}\n\n### ${a.heading}\n\n${blocks(a.intro)}\n\n${steps}\n\n### ${a.toolsLabel}\n\n${tools}${also}${closing}`);
+  }
+
   // Tech stack
   const tech = find(sections, "techStack");
   if (tech) {

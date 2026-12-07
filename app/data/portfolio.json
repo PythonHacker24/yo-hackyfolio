@@ -289,7 +289,7 @@
       "slug": "thinking-before-building",
       "kicker": "Essay",
       "title": "Thinking Before Building",
-      "description": "A startup hackathon taught me that clarity beats speed \u2014 execution without direction just moves you faster in the wrong direction.",
+      "description": "A startup hackathon taught me that clarity beats speed — execution without direction just moves you faster in the wrong direction.",
       "date": "2026-07-03",
       "blocks": [
         {
@@ -502,7 +502,7 @@
       "data": {
         "image": "/me.png",
         "name": "Aditya Patil",
-        "phonetic": "/\u0259\u02c8d\u026atj\u0259 p\u0251\u02d0\u02c8ti\u02d0l/",
+        "phonetic": "/əˈdɪtjə pɑːˈtiːl/",
         "noun": "noun",
         "timezone": {
           "label": "IST",
@@ -548,11 +548,9 @@
             "link": "https://www.joinef.com/",
             "logo": "https://upload.wikimedia.org/wikipedia/commons/9/95/Entrepreneurs_First_Logo.png",
             "body": [
-              "As a Founder in Residence at Entrepreneurs First (EF), a premier global talent investor and startup accelerator, I was immersed in designing and developing cutting-edge Agentic AI systems.",
-              "Built autonomous, goal-driven AI agents that shifted from suggestion-based tools to proactive execution, enabling seamless human-AI collaboration and redefining task automation and decision-making.",
-              "Drove a bold vision for the future of computing: making traditional web browsing obsolete, turning personal data into the primary interface, and empowering agentic systems to independently handle complex responsibilities.",
-              "Operated in a high-intensity environment surrounded by world-class cofounders, mentors, and resources, using EF's structured support to explore, validate, and iterate on ideas at pace.",
-              "Positioned at the forefront of a paradigm shift in AI, tackling hard technical and conceptual challenges to create meaningful, scalable impact in the emerging agentic era."
+              "I joined Entrepreneurs First as a Founder in Residence and spent my time there building agentic AI systems.",
+              "The idea I worked on was agents that act on your behalf instead of only suggesting things, with your personal data as the interface rather than a web browser.",
+              "Working alongside cofounders and mentors, I learned how to explore an idea, validate it quickly, and iterate."
             ]
           },
           {
@@ -597,8 +595,73 @@
       }
     },
     {
+      "type": "aiWorkflow",
+      "title": "How I Work with Coding Agents",
+      "data": {
+        "heading": "I think, therefore I am.",
+        "intro": [
+          "AI is great at implementing. So I spend my time on what it can't do for me: thinking through how things should be done, strategically and for the long term."
+        ],
+        "steps": [
+          {
+            "label": "Think",
+            "text": "Hours on the high-level questions before any code exists."
+          },
+          {
+            "label": "Plan",
+            "text": "Docs that turn the thinking into an architecture and a plan."
+          },
+          {
+            "label": "Delegate",
+            "text": "Claude Code takes over. I fork a lot to spread context across projects."
+          },
+          {
+            "label": "Collaborate",
+            "text": "Artifacts carry the work to my team."
+          }
+        ],
+        "toolsLabel": "The agents behind it",
+        "tools": [
+          {
+            "name": "Claude Code",
+            "logo": "claude",
+            "status": "Daily driver",
+            "note": "My go-to, used pretty much every day for about a year.",
+            "tags": [
+              "Forks",
+              "Artifacts",
+              "Docs"
+            ]
+          },
+          {
+            "name": "Codex",
+            "logo": "openai",
+            "status": "Experimenting",
+            "note": "Good for fast marketing and sales work, MCP, orchestration and automations."
+          },
+          {
+            "name": "Cursor",
+            "logo": "cursor",
+            "status": "Retired",
+            "note": "Was a power user. Stopped after some product changes."
+          }
+        ],
+        "alsoTried": {
+          "label": "Also tried",
+          "items": [
+            "Conductor",
+            "Pi",
+            "Hermes"
+          ]
+        },
+        "closing": [
+          "My rule: give any new tool a week. If you like it, adopt it."
+        ]
+      }
+    },
+    {
       "type": "techStack",
-      "title": "Generalist by Heart, Specialist by Profession",
+      "title": "Things I Have Hands-On Experience With",
       "data": {
         "categories": [
           {
@@ -746,6 +809,7 @@
           "Then I worked on **Gloss Card**, and for the first time, a customer actually wanted to buy it for their product. That validation, knowing someone saw enough value to pay, was a turning point.",
           "After that, I built **NeuraLeap**, where I had the most meaningful user interactions yet, HRs from established firms. I worked on data pipelines capable of handling 50 million LinkedIn profiles and processing them with AI. The scale was different, the stakes were higher, and the technical challenges forced me to level up.",
           "Most recently, I worked on **Meteor**, an AI SEO toolkit at Entrepreneurs First. This time, my product was being used by 6 YC-backed companies. Real users. Real traction. Real feedback loops.",
+          "Now I am a Founding Engineer at **Remix**, a seed-stage company backed by YC, Corazon, and an angel investor. Everything before this was practice for building here.",
           "**So yes, hard work and consistency pay off. Each product was a step forward, even when it didn't feel like it at the time.**"
         ]
       }
@@ -760,8 +824,8 @@
         "image": "/doubledart-logo.svg",
         "cardImage": "/doubledart-illustration.png",
         "body": [
-          "a 3-day social experiment i shipped with a batchmate: graduating students anonymously dart the people they noticed over four years. a crush stays sealed forever unless it is mutual, and only then are both names revealed.",
-          "built lean on Supabase and Vercel with college-email Google sign-in. no ops team, no data hoarding, the database was destroyed after the event and only anonymized stats remain."
+          "a 3-day social experiment i shipped with a batchmate: graduating students anonymously dart their crushes, and names are revealed only when it is mutual.",
+          "built lean on Supabase and Vercel with college-email sign-in. the database was destroyed after the event, and only anonymized stats remain."
         ],
         "stats": [
           {
@@ -779,22 +843,6 @@
           {
             "value": "766",
             "label": "unique visitors"
-          },
-          {
-            "value": "80.7K",
-            "label": "Supabase requests"
-          },
-          {
-            "value": "3.2K",
-            "label": "page views"
-          },
-          {
-            "value": "85%",
-            "label": "mobile traffic"
-          },
-          {
-            "value": "9.2%",
-            "label": "crushes reciprocated"
           }
         ],
         "footerLink": {
@@ -832,7 +880,7 @@
       "type": "youtube",
       "title": "My YouTube Channel",
       "data": {
-        "image": "/youtube-profile.png",
+        "image": "/youtube-profile.jpg",
         "logo": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Youtube_logo.png",
         "name": "Aditya's YouTube Channel",
         "url": "https://www.youtube.com/@theracecondition",
@@ -877,10 +925,10 @@
         "items": [
           {
             "title": "National Institute of Technology Hamirpur",
-            "role": "Electrical Engineering",
+            "role": "B.Tech, Electrical Engineering",
             "logo": "https://nith.ac.in/uploads/topics/nit-logo15954991401255.jpg",
             "body": [
-              "2022 - Surviving"
+              "2022 - 2026"
             ]
           }
         ]

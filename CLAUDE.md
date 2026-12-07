@@ -106,6 +106,27 @@ File: `app/components/sections/TechStackSection.tsx`
 ```
 The `slug` must match a valid icon on [simpleicons.org](https://simpleicons.org). Check the site if unsure.
 
+### `aiWorkflow`
+File: `app/components/sections/AiWorkflowSection.tsx`
+```json
+{
+  "type": "aiWorkflow",
+  "title": "How I Work with Coding Agents",
+  "data": {
+    "heading": "Card heading",
+    "intro": [ ...blocks ],
+    "steps": [ { "label": "Think", "text": "one or two sentences" } ],
+    "toolsLabel": "The agents behind it",
+    "tools": [
+      { "name": "Claude Code", "logo": "claude", "status": "Daily driver", "note": "...", "tags": ["Forks"] }
+    ],
+    "alsoTried": { "label": "Other harnesses", "items": ["Pi"] },
+    "closing": [ ...blocks ]
+  }
+}
+```
+`logo` is a bundled key (`claude`, `openai`, see `app/components/AgentLogo.tsx`) or a simpleicons.org slug; omit it for a monogram. `collapsedHeight` (default `max-h-48`), `note`, `tags`, `alsoTried`, and `closing` are optional.
+
 ### `expandableCard`
 File: `app/components/sections/ExpandableCardSection.tsx`
 ```json
