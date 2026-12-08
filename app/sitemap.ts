@@ -11,6 +11,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
             changeFrequency: 'monthly',
             priority: 1,
         },
+        {
+            url: `${baseUrl}/thoughts`,
+            lastModified: new Date(),
+            changeFrequency: 'monthly',
+            priority: 0.6,
+        },
         // Every post is picked up automatically from app/data/posts.ts
         ...posts.map((post) => ({
             url: `${baseUrl}/${post.slug}`,

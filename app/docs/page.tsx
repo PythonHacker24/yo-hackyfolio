@@ -8,7 +8,8 @@ import { CodeBlock } from "../components/docs/CodeBlock";
 import { PromptCard } from "../components/docs/PromptCard";
 
 export const metadata: Metadata = {
-  title: "Docs — Hackyfolio",
+  title: { absolute: "Docs — Hackyfolio" },
+  alternates: { canonical: "/docs" },
   description: "How to build and customize a JSON-driven portfolio.",
 };
 

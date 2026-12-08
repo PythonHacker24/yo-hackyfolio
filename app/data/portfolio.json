@@ -1,6 +1,12 @@
 {
   "meta": {
     "siteUrl": "https://www.justaditya.com/",
+    "seo": {
+      "title": "Aditya Patil | Founding Engineer at Remix (YC W26)",
+      "description": "Aditya Patil is a software engineer and Founding Engineer at Remix (YC W26). Portfolio, projects, essays, and how he builds with coding agents.",
+      "jobTitle": "Founding Engineer",
+      "worksFor": "Remix"
+    },
     "calendarUrl": "https://cal.com/adi-patil/30min",
     "email": "adityapatil24680@gmail.com"
   },

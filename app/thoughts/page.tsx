@@ -9,6 +9,7 @@ import { readingTime } from "../data/postHelpers";
 export const metadata: Metadata = {
   title: "Thoughts",
   description: "Essays and notes by Aditya Patil.",
+  alternates: { canonical: "/thoughts" },
 };
 
 export default function ThoughtsPage() {

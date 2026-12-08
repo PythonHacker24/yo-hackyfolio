@@ -7,6 +7,7 @@ import { ThemeToggle } from "../components/ThemeToggle";
 import { Inline } from "../components/RichText";
 import { CopyEssayButton } from "../components/essay/CopyEssayButton";
 import { getPost, posts } from "../data/posts";
+import portfolio from "../data/portfolio.json";
 import { chatGptUrl, postToMarkdown, readingTime } from "../data/postHelpers";
 
 /** Pre-render every post at build time. */
@@ -22,7 +23,20 @@ export async function generateMetadata({
   const { slug } = await params;
   const post = getPost(slug);
   if (!post) return {};
-  return { title: post.title, description: post.description };
+  return {
+    title: post.title,
+    description: post.description,
+    alternates: { canonical: `/${post.slug}` },
+    openGraph: {
+      type: "article",
+      title: post.title,
+      description: post.description,
+      url: `/${post.slug}`,
+      publishedTime: post.date,
+      authors: ["Aditya Patil"],
+      images: [{ url: "/og.png", width: 1200, height: 630, alt: post.title }],
+    },
+  };
 }
 
 export default async function PostPage({
@@ -34,12 +48,30 @@ export default async function PostPage({
   const post = getPost(slug);
   if (!post) notFound();
 
+  const siteUrl = portfolio.meta.siteUrl.replace(/\/$/, "");
+  const articleJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    headline: post.title,
+    description: post.description,
+    datePublished: post.date,
+    url: `${siteUrl}/${post.slug}`,
+    mainEntityOfPage: `${siteUrl}/${post.slug}`,
+    image: `${siteUrl}/og.png`,
+    author: { "@type": "Person", "@id": `${siteUrl}/#person`, name: "Aditya Patil", url: siteUrl },
+  };
+
   return (
     <div className="relative flex min-h-screen flex-col items-center bg-white dark:bg-black px-3 pt-16 text-black dark:text-white selection:bg-black dark:selection:bg-white selection:text-white dark:selection:text-black pb-32 sm:px-4 sm:pt-24 sm:pb-40 overflow-x-hidden transition-colors duration-300">
       {/* Theme Toggle in Top Right */}
       <div className="fixed top-6 right-6 z-50">
         <ThemeToggle />
       </div>
+
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(articleJsonLd).replace(/</g, "\\u003c") }}
+      />
 
       <main className="flex w-full max-w-2xl flex-col text-left">
         {/* Header */}

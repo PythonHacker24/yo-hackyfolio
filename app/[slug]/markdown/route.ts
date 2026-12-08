@@ -1,5 +1,6 @@
 import { getPost, posts } from "../../data/posts";
 import { postToMarkdown } from "../../data/postHelpers";
+import portfolio from "../../data/portfolio.json";
 
 /** Pre-render the markdown endpoint for every post at build time. */
 export function generateStaticParams() {
@@ -23,6 +24,8 @@ export async function GET(
   return new Response(postToMarkdown(post), {
     headers: {
       "Content-Type": "text/markdown; charset=utf-8",
+      // Point search engines at the rendered post so the two don't compete.
+      Link: `<${portfolio.meta.siteUrl.replace(/\/$/, "")}/${post.slug}>; rel="canonical"`,
     },
   });
 }

@@ -32,6 +32,13 @@ export interface PortfolioMeta {
   siteUrl: string;
   calendarUrl: string;
   email: string;
+  /** Search-engine title/description and the facts used for structured data. */
+  seo?: {
+    title: string;
+    description: string;
+    jobTitle?: string;
+    worksFor?: string;
+  };
   /** Optional pill above the hero pointing at a featured page (e.g. an essay). */
   featured?: {
     tag: string;
